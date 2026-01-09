@@ -1,0 +1,10 @@
+# Fish shell variables (machine-specific)
+fish_variables
+
+# Backup files
+*~
+*.swp
+*.swo
+
+# macOS
+.DS_Store
